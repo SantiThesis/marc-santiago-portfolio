@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><meta name="theme-color" content="#111110" />
+    <meta name="description" content="Graphic and product design by Marc Santiago, including an interactive gallery of original posters." /><title>Graphic Design — Marc Santiago</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" /><script src="app.js" defer></script><script src="carousel.js" defer></script>
+  </head>
+  <body data-hide-lightbox-captions>
+    <header class="site-header"><a class="wordmark" href="index.html">MARC <span>SANTIAGO</span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button><nav class="primary-nav" id="primary-nav" aria-label="Primary navigation"><a href="index.html#about">About me</a><a href="index.html#projects">Projects</a><a href="index.html#contact">Contact</a></nav></header>
+    <main>
+      <section class="category-hero category-hero--design" aria-labelledby="page-title"><div class="category-hero-content"><p class="eyebrow"><span class="eyebrow-dot"></span> Ideas, shaped with intention</p><h1 id="page-title">GRAPHIC DESIGN<span class="period">.</span></h1><p>Visual identities and graphic pieces made to catch the eye and carry a clear message.</p></div><span class="category-index">03 / 03</span></section>
+      <section class="section category-intro"><div class="section-heading"><span>Product design</span><h2>Clarity in every<br /><em>detail.</em></h2></div><p class="lead">A modern payment card concept pairs cobalt blue with charcoal for strong contrast and a clear visual hierarchy. Careful spacing keeps the details easy to scan while personal line art gives the design a distinctive finish.</p></section>
+      <section class="section product-showcase" aria-label="Product design examples">
+        <button class="product-image" data-lightbox="assets/gallery/product-card-back.png" data-alt="Credit card back concept with a gold chip and line-art signature"><img src="assets/gallery/product-card-back.png" alt="Credit card back concept with a gold chip and line-art signature" loading="lazy" /></button>
+        <button class="product-image" data-lightbox="assets/gallery/product-card-front.png" data-alt="Cobalt blue Metrobank credit card concept"><img src="assets/gallery/product-card-front.png" alt="Cobalt blue Metrobank credit card concept" loading="lazy" /></button>
+      </section>
+      <section class="section poster-section" aria-labelledby="poster-title">
+        <div class="section-heading"><span>Poster design · 33 pieces</span><h2 id="poster-title">Poster design<span class="period">.</span></h2></div>
+        <p class="lead poster-intro">Bold typography, thoughtful color, and balanced composition help each poster communicate its message. Browse the collection below.</p>
+        <div class="poster-carousel" id="poster-carousel" aria-label="Poster design carousel">
+          <div class="poster-stage">
+            <button class="poster-art" type="button" data-poster-open data-lightbox="assets/posters/convergence.jpg" data-alt="Convergence poster design by Marc Santiago" aria-label="Open current poster at full size"><img data-poster-image src="assets/posters/convergence.jpg" alt="Convergence poster design by Marc Santiago" /></button>
+            <div class="poster-details"><p class="small-label" data-poster-count aria-live="polite">POSTER 01 / 33</p><h3 data-poster-title>Convergence</h3><div class="carousel-controls"><button type="button" data-poster-prev aria-label="Previous poster">←</button><button type="button" data-poster-next aria-label="Next poster">→</button></div></div>
+          </div>
+          <div class="poster-rail-wrap"><button class="rail-arrow" type="button" data-poster-prev aria-label="Previous poster">←</button><div class="poster-rail" data-poster-rail aria-label="Choose a poster"></div><button class="rail-arrow" type="button" data-poster-next aria-label="Next poster">→</button></div>
+          <p class="visually-hidden" data-poster-live aria-live="polite"></p>
+        </div>
+      </section>
+      <section class="next-project"><span>Return to selected work</span><a href="index.html#projects">All projects <b>↗</b></a></section>
+    </main>
+    <footer class="site-footer"><a class="footer-wordmark" href="index.html">MARC SANTIAGO</a><nav aria-label="Footer navigation"><a href="index.html#about">About me</a><a href="index.html#projects">Projects</a><a href="index.html#contact">Contact</a></nav><p>© <span data-year></span> Marc Santiago</p></footer>
+  </body>
+</html>
